@@ -1,0 +1,151 @@
+-- MAIN
+    AutoFarm         = true,
+    JobMode          = "fishing",  -- fishing / stocker / cooking / atm_swiper / janitor
+    BrokeFallbackJob = "janitor",  -- janitor / cooking / stocker
+    Farming          = false,
+    StaminaFarm      = true,
+
+    -- JOB RANDOMIZER
+    JobRandomizer         = false,
+    JobRandomizerInterval = 30,  -- minutes
+    JobRandomizerPool     = { "atm_swiper", "stocker", "cooking", "janitor", "fishing" },
+
+    -- EARN LIMIT
+    EarnLimit        = false,
+    EarnLimitAmount  = 100000,
+    EarnLimitMinutes = 60,
+
+    -- ACCOUNT FINISHER
+    Finisher         = false,
+    FinisherLauncher = "storm",     -- "storm" / "horst"
+    FinisherTarget   = 10000000,
+    FinisherInterval = 60,          -- seconds
+    FinisherBy       = "money",     -- "money" / "level"
+    FinisherSkill    = "total_level", -- total_level / fishing / stamina / cook / farmer / shelf_stocker / janitor / atm_hacker
+    FinisherLevel    = 70,
+
+    -- SERVER HOPPING
+    AutoHop           = false,
+    AutoHopInterval   = 60,  -- minutes
+    AutoHopMaxPlayers = 0,   -- 0 = off
+    HopReexecute      = false,
+    HopMethod         = "hop",  -- hop / kick
+    MoneyStallRejoin  = true,
+    HopOnDeath        = true,
+
+    -- VEHICLE
+    VehicleType       = "car",   -- bike / car
+    Vehicle           = "auto",  -- auto / vehicle name
+    AutoRepairVehicle = true,
+
+    -- MONEY
+    AutoDeposit      = true,
+    DepositThreshold = 200,
+
+    -- ATM SWIPER
+    SwiperUnderground = false,
+    AutoBuyTools      = true,
+    BulkBuyCount      = 5,
+    SwiperHackTool    = "best",  -- best / HackToolQuantum / HackToolUltimate / HackToolPro / HackToolBasic
+
+    -- COOK
+    AutoBuySkillet = true,
+
+    -- FISHING
+    FishingRod         = "smart",  -- smart / rod name
+    FishingBait        = "smart",  -- smart / bait name
+    BaitPerTrip        = 12,
+    FishSpot           = "smart",  -- smart / 0 / 10 / 40 / 70 / 75
+    FishAutoLicense    = false,
+    FishSell           = 12,
+    FishCastGap        = 0,        -- seconds
+    UndergroundMode    = "full",   -- full / semi / sky / off
+    FishSkipSell       = false,
+    FishStaminaFarm    = false,
+    FpsCap             = 999,
+    EcoMode            = false,
+    EcoFps             = 5,        -- 1-60
+    CustomBobbers      = {},       -- { ["<minLevel>"] = { x, y, z } }
+    CustomBobberRadius = 0,        -- studs; 0 = the exact point
+
+    FishSkipEnabled   = false,
+    FishSkipType      = "cancel",  -- cancel / drop
+    FishMinRarity     = "Common",  -- Common / Uncommon / Rare / Epic / Legendary / Omega
+    FishKeepOnlyLvl70 = false,
+
+    FishSellNow      = true,
+    FishSellNowTiers = { "Legendary", "Omega" },
+
+    FishWebhook        = "YOUR_WEBHOOK_URL",
+    FishWebhookEnabled = true,
+    FishNotifyTiers    = { "Legendary", "Omega" },
+    FishWebhookFields  = { "Fish", "Tier", "Weight" },  -- + Account / Hand Cash / Bank / Fishing Level
+
+    -- FISH MERGE
+    FishFunnelRole         = "off",  -- off / fisher / receiver
+    FishMergeJobId         = "",        -- "" = off
+    FishMergeTarget        = "",        -- username; "" = receiver at the stand
+    FishFunnelSpot         = 70,        -- 70 / 75
+    FishFunnelRarities     = { "Epic", "Legendary", "Omega" },
+    FishReceiverFish       = false,
+    FishMergeReceiverRange = 60,        -- studs; 10-150
+    FishMergeDropRange     = 45,        -- studs; 5-150
+
+    -- PROTECTION
+    AutoRespawn  = true,
+    AutoHit      = false,
+    AntiRagdoll  = false,
+    AntiKill     = true,
+    HopOnPeek    = false,
+    AutoShiesty  = false,
+    AutoEShot    = false,
+    SafeRestack  = false,  -- merge partial stacks in the safe after a deposit
+    HideUsername = false,
+
+    -- STOCKER
+    BestBox = true,
+    BoxType = "NormalBox",  -- NormalBox / SunflowerSeedsBox / ElectronicsBox / GoldenBox
+
+    -- JANITOR
+    PuddleTarget = "nearest",  -- smart / nearest
+
+    -- FARMING
+    FarmPotUpgrade     = true,
+    FarmSeed           = "smart",  -- smart / SunflowerSeeds / CornSeeds / TomatoSeeds / GoldenTomatoSeeds
+    FarmWater          = true,
+    FarmWaterThreshold = 60,
+
+    -- MONEY MERGE
+    MoneyMerge             = false,
+    MoneyMergeRole         = "receiver",  -- receiver / dropper
+    MoneyMergeUnderground  = false,
+    MoneyMergeWaitCooldown = false,
+    MoneyMergeRejoin       = false,
+
+    -- GAMBLE CAR
+    SkipSpinAnimation = true,
+    GambleUnderground = false,
+    GambleSpinSecs    = 1.5,      -- seconds between spins (car + crate)
+    GambleCarTier     = "Elite",  -- Basic / Rare / Elite / Omega
+    GambleCarCrate    = "dealer", -- dealer / mansion
+    GambleCarTargets  = {},
+    GamblePawnNames   = {},
+
+    -- GAMBLE CRATE
+    GambleCrate            = "Weapon Crate",  -- Weapon Crate / Ammo Crate / Gun Parts / Car Parts
+    GambleCrateTier        = "Basic",
+    GambleCrateTargets     = {},
+    GambleCrateMinMoney    = 0,               -- 0 = 10% of your money
+    GambleCrateLeftover    = "pawn",          -- pawn / drop
+    GambleCrateUnderground = false,
+
+    -- EVENT
+    AutoSnowman   = false,
+    SnowmanTravel = "underground",  -- underground / onground
+
+    -- DISPLAY
+    FpsBoost        = false,
+    FpsBoostExtreme = true,
+    FpsCap = 60,
+    Whitescreen     = false,
+}
